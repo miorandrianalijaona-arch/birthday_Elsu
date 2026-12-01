@@ -48,6 +48,7 @@ body {
     max-width: 650px;
     width: 100%;
     animation: fadeIn 1.5s ease;
+    font-style: italic;
 }
 
 .small-title,
