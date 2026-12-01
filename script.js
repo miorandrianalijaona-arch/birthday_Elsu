@@ -72,22 +72,24 @@ letterBtn.addEventListener("click", () => {
 
 // ANIMATION DES PHOTOS AU DEFILEMENT
 const photoCards = document.querySelectorAll(".photo-card");
+const gallery = document.querySelector(".gallery");
 
-const observer = new IntersectionObserver((entries) => {
+if ("IntersectionObserver" in window && gallery && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    const observer = new IntersectionObserver((entries) => {
 
-    entries.forEach((entry) => {
-
-        if (entry.isIntersecting) {
-            entry.target.classList.add("show");
-            observer.unobserve(entry.target);
+        if (entries.some((entry) => entry.isIntersecting)) {
+            photoCards.forEach((photo, index) => {
+                window.setTimeout(() => {
+                    photo.classList.add("show");
+                }, index * 700);
+            });
+            observer.disconnect();
         }
 
+    }, {
+        threshold: 0.15
     });
 
-}, {
-    threshold: 0.15
-});
-
-photoCards.forEach((photo) => {
-    observer.observe(photo);
-});
+    document.documentElement.classList.add("js-ready");
+    observer.observe(gallery);
+}
