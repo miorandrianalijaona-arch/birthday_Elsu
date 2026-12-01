@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday | Mommy of Mathis</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- PAGE D'ACCUEIL -->
+    <div class="welcome-screen" id="welcome">
+        <div class="welcome-content">
+            <span class="small-title">A SPECIAL DAY FOR</span>
+            <h1>Mommy of Mathis</h1>
+            <p>A little surprise, made with love.</p>
+            <button id="openBtn">OPEN YOUR SURPRISE ♡</button>
+            <span class="bottom-note">December 02 · A day to celebrate you</span>
+        </div>
+    </div>
+
+    <!-- CONTENU PRINCIPAL -->
+    <main id="mainContent" class="hidden">
+
+        <header class="hero">
+            <span class="eyebrow">A DAY AS BEAUTIFUL AS YOU</span>
+            <h1>Happy Birthday</h1>
+            <h2>Mommy of Mathis</h2>
+            <p>Today is all about celebrating you.</p>
+            <div class="gold-line"></div>
+            <span class="date">DECEMBER 02</span>
+        </header>
+
+        <!-- PHOTOS -->
+        <section class="memories section">
+            <span class="eyebrow">OUR LITTLE WORLD</span>
+            <h2>Beautiful Memories</h2>
+            <p class="section-description">
+                A collection of moments worth keeping forever.
+            </p>
+
+            <div class="gallery">
+                <div class="photo-card">
+                    <img src="assets/photos/photo1.jpg" alt="Beautiful memory 1">
+                    <span>A precious moment ♡</span>
+                </div>
+
+                <div class="photo-card">
+                    <img src="assets/photos/photo2.jpg" alt="Beautiful memory 2">
+                    <span>Forever in my heart</span>
+                </div>
+
+                <div class="photo-card">
+                    <img src="assets/photos/photo3.jpg" alt="Beautiful memory 3">
+                    <span>Little moments, big memories</span>
+                </div>
+
+                <div class="photo-card">
+                    <img src="assets/photos/photo4.jpg" alt="Beautiful memory 4">
+                    <span>Always special</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- LETTRE -->
+        <section class="letter-section section">
+            <span class="eyebrow">A MESSAGE FROM THE HEART</span>
+            <h2>A Letter For You</h2>
+
+            <div class="envelope" id="envelope">
+                <div class="envelope-icon">✉</div>
+                <p>A little letter, just for you.</p>
+                <button id="letterBtn">OPEN MY LETTER ♡</button>
+            </div>
+
+            <div class="letter hidden" id="letter">
+                <span class="letter-date">December 02</span>
+                <h3>Dear Mommy of Mathis,</h3>
+
+                <p>
+                    Today is your special day, and I wanted to create
+                    something different just for you.
+                </p>
+
+                <p>
+                    Thank you for being such a wonderful big sister.
+                    I hope your life is filled with happiness, peace,
+                    love and beautiful surprises.
+                </p>
+
+                <p>
+                    May this new chapter bring you countless reasons
+                    to smile and unforgettable memories.
+                </p>
+
+                <p>
+                    Never forget how special you are and how much
+                    you mean to me.
+                </p>
+
+                <p class="signature">
+                    With all my love,<br>
+                    Your little sister ♡
+                </p>
+            </div>
+        </section>
+
+        <!-- MESSAGE FINAL -->
+        <section class="final-section">
+            <span>WITH LOVE, ALWAYS</span>
+            <h2>May your dreams bloom beautifully.</h2>
+            <p>Happy Birthday, Mommy of Mathis ♡</p>
+            <div class="final-heart">♡</div>
+        </section>
+
+        <footer>
+            Made with love & a little bit of code.
+            <br>
+            © Birthday Project 2026
+        </footer>
+
+    </main>
+
+    <!-- MUSIQUE -->
+    <audio id="birthdayMusic" loop>
+        <source src="assets/music/birthday.mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="musicBtn" class="music-btn hidden"
+            aria-label="Activer ou désactiver la musique">
+        ♫
+    </button>
+
+</body>
+</html>
